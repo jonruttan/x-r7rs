@@ -30,7 +30,7 @@ name, if it is missing.
 
 ## Status
 
-**621 of 648 specs green** against x-lang **v0.60.0** and x-r5rs **v0.3.0**.
+**621 of 648 specs green** against x-lang **v0.68.0** and x-r5rs **v0.3.0**.
 
 The 27 that do not pass are recorded by name in
 [`tests/contract/known-failures.txt`](tests/contract/known-failures.txt), and
@@ -140,7 +140,7 @@ not fail a spec, it fails to load.
 
 **v0.3.0 is what the row declares**, because the comparison is equality rather
 than a minimum: it answers *which x-r5rs was this built and tested against*,
-and only that version satisfies it. It is also the floor on x-lang v0.60.0: the
+and only that version satisfies it. It is also the floor on x-lang v0.60.0: the <!-- release-ref: history -->
 first x-r5rs in the bundle shape, and the first whose `define` binds where its
 own library reads it.
 
