@@ -30,7 +30,7 @@ name, if it is missing.
 
 ## Status
 
-**621 of 648 specs green** against x-lang **v0.74.0** and x-r5rs **v0.3.0**.
+**621 of 648 specs green** against x-lang **v0.75.0** and x-r5rs **v0.3.0**.
 
 The 27 that do not pass are recorded by name in
 [`tests/contract/known-failures.txt`](tests/contract/known-failures.txt), and
